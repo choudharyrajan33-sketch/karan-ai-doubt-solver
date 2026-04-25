@@ -1,36 +1,72 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🧠 Karan AI — Hinglish Doubt Solver
 
-## Getting Started
+> *"Bolo ya likho — jawab Hinglish mein, code examples ke saath"*
 
-First, run the development server:
+## 🚀 Live Demo
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+**👉 [Click Here to Try Karan AI](https://karan-ai-doubt-solver.vercel.app)**
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## 📌 Project Overview
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Karan AI is a **voice-first web app** where Indian college students can ask programming doubts in **Hinglish** (Hindi + English mix) and get instant answers with **code examples**.
 
-## Learn More
+### 🎯 Problem Statement
 
-To learn more about Next.js, take a look at the following resources:
+- 65%+ Indian college students hesitate to ask doubts in English
+- Existing AI tools give English responses → hard to understand
+- **No voice-based Hinglish tutor exists** for Indian students
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 💡 Solution
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Karan AI breaks the language barrier by:
+- 🎤 Accepting **voice input** in Hinglish/Hindi
+- 📝 Supporting **text input** as fallback
+- 🇮🇳 Responding in **Hinglish** with proper code examples
+- ♾️ **100% free** — unlimited usage
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## ✨ Features
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| Feature | Description |
+|---------|-------------|
+| 🎤 **Voice Input** | Press & hold button, speak your doubt in Hinglish |
+| 📝 **Text Input** | Type your doubt if you prefer |
+| 🇮🇳 **Hinglish Responses** | Hindi + English mix for easy understanding |
+| 💻 **Code Examples** | Proper syntax with common mistakes explained |
+| 🌙 **Dark/Light Mode** | Toggle theme as per your preference |
+| 📋 **Copy Answer** | One-click copy to clipboard |
+| ♾️ **Unlimited Free** | No daily limits, no charges |
+
+---
+
+## 🛠️ Technology Stack
+
+- **Frontend**: Next.js 14 (App Router)
+- **Styling**: Tailwind CSS + Custom animations
+- **AI Model**: Google Gemini API
+- **Voice Input**: Web Speech API (hi-IN locale)
+- **Hosting**: Vercel
+
+---
+
+## 🔗 Links
+
+| Type | Link |
+|------|------|
+| **Live Demo** | [https://karan-ai-doubt-solver.vercel.app](https://karan-ai-doubt-solver.vercel.app) |
+| **GitHub** | [https://github.com/choudharyrajan33-sketch/karan-ai-doubt-solver](https://github.com/choudharyrajan33-sketch/karan-ai-doubt-solver) |
+
+---
+
+## 👤 Team
+
+**Infinity One** — Solo Team (Karan)
+
+---
+
+## 📝 License
+
+MIT License — Free for everyone
